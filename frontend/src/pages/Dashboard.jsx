@@ -1,8 +1,12 @@
-import React from 'react'
+
+import CustomerForm from '../components/CustomerForm'
+import './Dashboard.css'
 
 const Dashboard = () => {
     return (
-        <div>Dashboard</div>
+        <main className="dashboard-container">
+            <CustomerForm />
+        </main>
     )
 }
 
